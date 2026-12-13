@@ -1,0 +1,14 @@
+{
+  "name": "nano-ws",
+  "version": "1.0.0",
+  "description": "Zero-dependency RFC 6455 WebSocket Server, Pub/Sub Topic Broker & Live Chat UI",
+  "main": "src/server.js",
+  "bin": {
+    "nano-ws": "src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
